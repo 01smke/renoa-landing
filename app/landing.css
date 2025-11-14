@@ -373,4 +373,5 @@ select:focus {
 .animate-scroll-left {
   animation: scroll-left 40s linear infinite;
   will-change: transform;
+  animation-delay: 0s;
 }
