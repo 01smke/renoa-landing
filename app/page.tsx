@@ -287,7 +287,7 @@ export default function Home() {
         <div className="relative w-screen mt-4 left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] overflow-hidden">
           <div className="flex gap-4 animate-scroll-left w-[200%]">
             {/* Duplicate neighborhoods for seamless infinite loop */}
-            {[...chicagoNeighborhoods, ...chicagoNeighborhoods, ...chicagoNeighborhoods].map((hood, index) => (
+            {[...chicagoNeighborhoods, ...chicagoNeighborhoods].map((hood, index) => (
               <span
                 key={`${hood}-${index}`}
                 className="text-[#2d5016] text-sm font-semibold whitespace-nowrap flex-shrink-0"
