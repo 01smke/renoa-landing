@@ -366,11 +366,10 @@ select:focus {
     transform: translateX(0);
   }
   100% {
-    transform: translateX(calc(-50% - 8px));
+    transform: translateX(-33.333%);
   }
 }
 
 .animate-scroll-left {
   animation: scroll-left 30s linear infinite;
-  display: flex;
 }
