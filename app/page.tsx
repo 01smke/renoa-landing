@@ -299,7 +299,7 @@ export default function Home() {
       </section>
 
       {/* Gradient Transition */}
-      <div className="h-56 bg-gradient-to-b from-[#a3be8c]/100 via-[#c8d5b9]/60 via-30% via-[#e8ede0]/30 via-60% to-white/0"></div>
+      <div className="h-16 bg-gradient-to-b from-[#a3be8c]/100 via-[#c8d5b9]/60 via-30% via-[#e8ede0]/30 via-60% to-white/0"></div>
 
       {/* How It Works */}
       <section id="how" className="bg-white px-6 py-12 md:py-16">
