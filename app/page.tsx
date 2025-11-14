@@ -284,9 +284,9 @@ export default function Home() {
         <h2 className="text-lg font-bold text-[#2d5016] mb-4 tracking-tight inline-block px-6 py-2 border border-[#a3be8c]/30 rounded-lg">
           Serving Chicago Neighborhoods
         </h2>
-        <div className="relative w-screen mt-4 left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] overflow-hidden">
-          <div className="flex gap-4 animate-scroll-left w-[200%]">
-            {/* Duplicate neighborhoods for seamless infinite loop */}
+        <div className="w-full overflow-hidden mt-4">
+          <div className="flex gap-4 animate-scroll-left" style={{ width: 'fit-content' }}>
+            {/* Duplicate neighborhoods for seamless infinite loop - show full initial set + repeat */}
             {[...chicagoNeighborhoods, ...chicagoNeighborhoods].map((hood, index) => (
               <span
                 key={`${hood}-${index}`}
