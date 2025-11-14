@@ -164,7 +164,7 @@ export default function Home() {
       </nav>
 
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-start justify-center bg-gradient-to-b from-[#ebe8df] via-[#c8d5b9] to-[#a3be8c] pt-24 pb-0 px-6 overflow-hidden">
+      <section className="relative min-h-screen flex items-start justify-center bg-gradient-to-b from-[#ebe8df] via-[#c8d5b9] to-[#a3be8c] pt-24 pb-0 px-6">
         <AnimatedBackground />
 
         <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12">
