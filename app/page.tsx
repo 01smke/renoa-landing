@@ -277,7 +277,7 @@ export default function Home() {
           </div>
 
           {/* Chicago Neighborhoods */}
-          <div className="flex flex-col items-start justify-start mx-auto -mb-1.25 px-12 pb-32 w-full">
+          <div className="flex flex-col items-center justify-center mx-auto -mb-1.25 pb-32 w-screen relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw]">
             <h2 className="text-lg font-bold text-[#2d5016] mb-4 tracking-tight inline-block px-6 py-2 border border-[#a3be8c]/30 rounded-lg">
               Serving Chicago Neighborhoods
             </h2>
