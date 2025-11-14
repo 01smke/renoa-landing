@@ -275,24 +275,24 @@ export default function Home() {
               </div>
             </div>
           </div>
+        </div>
 
-          {/* Chicago Neighborhoods */}
-          <div className="flex flex-col items-center justify-center mx-auto -mb-1.25 pb-32 w-screen relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw]">
-            <h2 className="text-lg font-bold text-[#2d5016] mb-4 tracking-tight inline-block px-6 py-2 border border-[#a3be8c]/30 rounded-lg">
-              Serving Chicago Neighborhoods
-            </h2>
-            <div className="relative overflow-hidden w-full mt-4">
-              <div className="flex gap-4 animate-scroll-left">
-                {/* Duplicate neighborhoods for seamless infinite loop */}
-                {[...chicagoNeighborhoods, ...chicagoNeighborhoods, ...chicagoNeighborhoods, ...chicagoNeighborhoods].map((hood, index) => (
-                  <span
-                    key={`${hood}-${index}`}
-                    className="text-[#2d5016] text-sm font-semibold whitespace-nowrap flex-shrink-0"
-                  >
-                    {hood}
-                  </span>
-                ))}
-              </div>
+        {/* Chicago Neighborhoods */}
+        <div className="flex flex-col items-center justify-center -mb-1.25 pb-32 w-full">
+          <h2 className="text-lg font-bold text-[#2d5016] mb-4 tracking-tight inline-block px-6 py-2 border border-[#a3be8c]/30 rounded-lg">
+            Serving Chicago Neighborhoods
+          </h2>
+          <div className="relative w-screen mt-4 left-1/2 right-1/2 -ml-[50vw] -mr-[50vw]">
+            <div className="flex gap-4 animate-scroll-left">
+              {/* Duplicate neighborhoods for seamless infinite loop */}
+              {[...chicagoNeighborhoods, ...chicagoNeighborhoods, ...chicagoNeighborhoods, ...chicagoNeighborhoods].map((hood, index) => (
+                <span
+                  key={`${hood}-${index}`}
+                  className="text-[#2d5016] text-sm font-semibold whitespace-nowrap flex-shrink-0"
+                >
+                  {hood}
+                </span>
+              ))}
             </div>
           </div>
         </div>
