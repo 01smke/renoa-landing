@@ -276,12 +276,10 @@ export default function Home() {
             </div>
 
             {/* Chicago Neighborhoods */}
-            <div className="mt-12 mb-[-6rem] w-screen relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] overflow-hidden">
-              <div className="inline-block mx-auto">
-                <h2 className="text-lg font-bold text-[#2d5016] mb-4 tracking-tight text-center px-6 py-2 border border-[#a3be8c]/30 rounded-lg inline-block">
-                  Serving Chicago Neighborhoods
-                </h2>
-              </div>
+            <div className="flex flex-col items-start justify-start mx-auto -mb-1.25 px-12 pb-32 w-full">
+              <h2 className="text-lg font-bold text-[#2d5016] mb-4 tracking-tight inline-block px-6 py-2 border border-[#a3be8c]/30 rounded-lg">
+                Serving Chicago Neighborhoods
+              </h2>
               <div className="relative overflow-hidden w-full mt-4">
                 <div className="flex gap-4 animate-scroll-left">
                   {/* Duplicate neighborhoods for seamless infinite loop */}
