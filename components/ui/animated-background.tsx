@@ -4,9 +4,11 @@ import { useEffect, useState, useMemo } from "react";
 
 export function AnimatedBackground() {
   const [isLoaded, setIsLoaded] = useState(false);
+  const [isMounted, setIsMounted] = useState(false);
 
   // Pre-calculate all dot properties ONCE and memoize them
   const dots = useMemo(() => {
+    if (!isMounted) return [];
     return [...Array(20)].map(() => ({
       size: Math.random() * 8 + 4,
       left: Math.random() * 100,
@@ -17,9 +19,10 @@ export function AnimatedBackground() {
       glow: Math.random() * 20 + 10,
       gradient: Math.random() * 30 + 20,
     }));
-  }, []); // Empty dependency array = calculate only once
+  }, [isMounted]);
 
   useEffect(() => {
+    setIsMounted(true);
     // Delay to prevent spawn tweaking
     const timer = setTimeout(() => {
       setIsLoaded(true);
