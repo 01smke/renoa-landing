@@ -308,7 +308,7 @@ export default function Home() {
             How It Works
           </h2>
           <div className="flex justify-center items-center gap-10">
-            <div className="w-[320px] h-[320px] bg-[#c8d5b9]/30 border border-[#a3be8c]/20 rounded-3xl p-8 hover:bg-[#c8d5b9]/50 transition-all duration-300 flex flex-col items-center text-center flex-shrink-0 flex-grow-0">
+            <div className="w-[320px] h-[294px] bg-[#c8d5b9]/30 border border-[#a3be8c]/20 rounded-3xl p-8 hover:bg-[#c8d5b9]/50 transition-all duration-300 flex flex-col items-center text-center flex-shrink-0 flex-grow-0">
               <div className="w-16 h-16 bg-[#c8d5b9] rounded-full flex items-center justify-center mb-4 mx-auto">
                 <svg className="w-8 h-8 text-[#2d5016]" fill="currentColor" viewBox="0 0 20 20">
                   <path d="M13.586 3.586a2 2 0 112.828 2.828l-.793.793-2.828-2.828.793-.793zM11.379 5.793L3 14.172V17h2.828l8.38-8.379-2.83-2.828z" />
@@ -318,7 +318,7 @@ export default function Home() {
               <p className="text-gray-700 leading-relaxed font-semibold text-sm text-center">Share your project details and requirements</p>
               <div className="text-4xl font-bold text-[#a3be8c]/40 text-center mt-4">1</div>
             </div>
-            <div className="w-[384px] h-[320px] bg-[#c8d5b9]/30 border border-[#a3be8c]/20 rounded-3xl p-8 hover:bg-[#c8d5b9]/50 transition-all duration-300 flex flex-col items-center text-center flex-shrink-0 flex-grow-0">
+            <div className="w-[384px] h-[322px] bg-[#c8d5b9]/30 border border-[#a3be8c]/20 rounded-3xl p-8 hover:bg-[#c8d5b9]/50 transition-all duration-300 flex flex-col items-center text-center flex-shrink-0 flex-grow-0">
               <div className="w-16 h-16 bg-[#c8d5b9] rounded-full flex items-center justify-center mb-4 mx-auto">
                 <svg className="w-8 h-8 text-[#2d5016]" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clipRule="evenodd" />
@@ -328,7 +328,7 @@ export default function Home() {
               <p className="text-gray-700 leading-relaxed font-semibold text-sm text-center">Our AI identifies the ideal contractor for your specific needs</p>
               <div className="text-4xl font-bold text-[#a3be8c]/40 text-center mt-4">2</div>
             </div>
-            <div className="w-[320px] h-[320px] bg-[#c8d5b9]/30 border border-[#a3be8c]/20 rounded-3xl p-8 hover:bg-[#c8d5b9]/50 transition-all duration-300 flex flex-col items-center text-center flex-shrink-0 flex-grow-0">
+            <div className="w-[320px] h-[294px] bg-[#c8d5b9]/30 border border-[#a3be8c]/20 rounded-3xl p-8 hover:bg-[#c8d5b9]/50 transition-all duration-300 flex flex-col items-center text-center flex-shrink-0 flex-grow-0">
               <div className="w-16 h-16 bg-[#c8d5b9] rounded-full flex items-center justify-center mb-4 mx-auto">
                 <svg className="w-8 h-8 text-[#2d5016]" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
