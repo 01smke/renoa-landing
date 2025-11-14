@@ -277,26 +277,27 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Chicago Neighborhoods */}
-        <div className="flex flex-col items-center justify-center -mb-1.25 pb-32 w-full">
-          <h2 className="text-lg font-bold text-[#2d5016] mb-4 tracking-tight inline-block px-6 py-2 border border-[#a3be8c]/30 rounded-lg">
-            Serving Chicago Neighborhoods
-          </h2>
-          <div className="relative w-screen mt-4 left-1/2 right-1/2 -ml-[50vw] -mr-[50vw]">
-            <div className="flex gap-4 animate-scroll-left">
-              {/* Duplicate neighborhoods for seamless infinite loop */}
-              {[...chicagoNeighborhoods, ...chicagoNeighborhoods, ...chicagoNeighborhoods, ...chicagoNeighborhoods].map((hood, index) => (
-                <span
-                  key={`${hood}-${index}`}
-                  className="text-[#2d5016] text-sm font-semibold whitespace-nowrap flex-shrink-0"
-                >
-                  {hood}
-                </span>
-              ))}
-            </div>
+      </section>
+
+      {/* Chicago Neighborhoods */}
+      <div className="flex flex-col items-center justify-center -mb-1.25 pb-32 w-full bg-gradient-to-b from-[#a3be8c] to-[#a3be8c]">
+        <h2 className="text-lg font-bold text-[#2d5016] mb-4 tracking-tight inline-block px-6 py-2 border border-[#a3be8c]/30 rounded-lg">
+          Serving Chicago Neighborhoods
+        </h2>
+        <div className="relative w-screen mt-4 left-1/2 right-1/2 -ml-[50vw] -mr-[50vw]">
+          <div className="flex gap-4 animate-scroll-left">
+            {/* Duplicate neighborhoods for seamless infinite loop */}
+            {[...chicagoNeighborhoods, ...chicagoNeighborhoods, ...chicagoNeighborhoods, ...chicagoNeighborhoods].map((hood, index) => (
+              <span
+                key={`${hood}-${index}`}
+                className="text-[#2d5016] text-sm font-semibold whitespace-nowrap flex-shrink-0"
+              >
+                {hood}
+              </span>
+            ))}
           </div>
         </div>
-      </section>
+      </div>
 
       {/* Gradient Transition */}
       <div className="h-16 bg-gradient-to-b from-[#a3be8c]/100 via-[#c8d5b9]/60 via-30% via-[#e8ede0]/30 via-60% to-white/0"></div>
